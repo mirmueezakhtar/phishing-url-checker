@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><img src="icons/32.png" alt="" width="20" height="20"> Phishing URL Checker</header>
+  <main>
+    <div id="verdict" class="verdict">Checking...</div>
+    <div id="host" class="host"></div>
+    <div class="meter"><span id="fill"></span></div>
+    <ul id="reasons"></ul>
+    <div class="row">
+      <button id="trust" hidden>Trust this site</button>
+    </div>
+    <details>
+      <summary>Trusted sites</summary>
+      <ul id="allow" class="allow"></ul>
+    </details>
+  </main>
+  <footer>Checks run on your computer. Nothing is sent anywhere.</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
